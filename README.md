@@ -2,6 +2,8 @@
 
 A desktop application to download TikTok videos without watermarks using ssstik.io automation. Built with Electron.
 
+![TikTok Downloader Preview](app-preview.png)
+
 ## 🚀 Features
 
 - **No Watermark**: Downloads clean videos directly from TikTok.
